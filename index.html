@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akshayataru | Order Milk</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header><div class="brand">🥛 Akshayataru</div><nav><a href="#products">Products</a><a href="#offers">Today's Offers</a><a href="#cart">Cart</a><a href="#about">About</a></nav></header>
+<section class="hero"><div class="emoji">🥛🌿</div><h1>Fresh Milk. Delivered to Your Door.</h1><p>Choose your products, add multiple items to your cart, enter your delivery details and send the complete order to Akshayataru WhatsApp.</p><a class="btn" href="#products">ORDER NOW</a></section>
+
+<main>
+<section id="offers" class="section"><h2>🔥 Today's Offers</h2><div id="offersGrid" class="cards"><p>Loading offers…</p></div></section>
+<section id="products" class="section"><h2>Our Products</h2><div id="productsGrid" class="cards"><p>Loading products…</p></div></section>
+<section id="cart" class="section"><h2>Your Cart</h2><div class="panel">
+<div id="cartItems">Your cart is empty.</div><div class="total">Items in cart: <span id="total">0</span></div>
+<div class="grid">
+<label>Name *<input id="name" required></label>
+<label>Mobile *<input id="phone" required type="tel"></label>
+</div>
+<label>Delivery type
+<select id="delivery"><option>One-time order</option><option>Daily delivery</option></select></label>
+<label>Address *<textarea id="address" rows="3" placeholder="House/flat, street, area"></textarea></label>
+<div class="location"><b>📍 Delivery location</b><div id="locationText">Not added.</div><button class="btn light" onclick="getLocation()">Add current location</button></div>
+<button class="btn full" onclick="sendOrder()">💬 SEND ORDER TO WHATSAPP</button>
+</div></section>
+
+<section id="about" class="section"><h2>About Akshayataru</h2><div class="panel"><p>For manufacturing unit information and more details, visit <a href="https://akshayataru.com" target="_blank">Akshayataru.com</a>.</p><div class="contact"><div><b>FOR ORDERS ONLY</b><br>Koushik<br><a href="tel:+919742107011">+91 97421 07011</a><br><a href="https://wa.me/919742107011">WhatsApp Orders</a></div><div><b>Email</b><br><a href="mailto:akshayatarutc@gmail.com">akshayatarutc@gmail.com</a><p>For more details visit <a href="https://www.akshayataru.com/" target="_blank">Akshayataru.com</a>.</p></div></div></div></section>
+</main>
+<footer>Akshayataru Milk • Koushik +91 97421 07011 • Nehemiya N +91 80505 09662</footer>
+<script src="config.js"></script><script src="store.js"></script>
+</body></html>

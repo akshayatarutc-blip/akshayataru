@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akshayataru | Admin</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header><div class="brand">🥛 Akshayataru Admin</div><nav><a href="index.html">Customer Site</a></nav></header>
+<main class="section">
+<div id="loginPanel" class="panel narrow"><h2>Admin Login</h2><p>Use the admin email/password created in Supabase Auth.</p><input id="email" type="email" placeholder="Admin email"><input id="password" type="password" placeholder="Password"><button class="btn full" onclick="login()">LOGIN</button><p id="loginMsg"></p></div>
+
+<div id="dashboard" style="display:none">
+<div class="adminTop"><h1>Dashboard</h1><button class="btn light" onclick="logout()">Logout</button></div>
+<div class="stats"><div class="stat">Today's Orders <b id="todayOrders">0</b></div><div class="stat">Today's Sales <b>₹<span id="todaySales">0</span></b></div><div class="stat">Customers <b id="customerCount">0</b></div></div>
+
+<div class="panel"><h2>Products</h2><div class="grid"><input id="pname" placeholder="Product name"><input id="pprice" type="number" placeholder="Price"><input id="punit" placeholder="Unit e.g. 1 Litre"></div><button class="btn" onclick="addProduct()">Add Product</button><div id="productTable"></div></div>
+
+<div class="panel"><h2>🔥 Daily Offers</h2>
+<div class="grid"><input id="offerTitle" placeholder="Offer title"><input id="offerDesc" placeholder="Offer description"><input id="offerStart" type="date"><input id="offerEnd" type="date"></div>
+<label><input id="offerActive" type="checkbox" checked> Show this offer to customers</label>
+<button class="btn" onclick="addOffer()">Add Offer</button><div id="offersTable"></div></div>
+<div class="panel"><h2>Orders</h2><button class="btn light" onclick="loadOrders()">Refresh Orders</button><div id="ordersTable"></div></div>
+</div>
+</main>
+<script src="config.js"></script><script src="admin.js"></script>
+</body></html>
